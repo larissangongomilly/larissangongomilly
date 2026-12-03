@@ -9,7 +9,6 @@ I study **business informatics at TU Berlin**, right where business and technolo
 - **Building products:** from the first idea to something live, including hackathons
 
 ## What I'm working on
-- **[OnSlot](https://github.com/larissangongomilly/OnSlot):** warns truck dispatchers before a delivery slot at a supermarket warehouse is missed and prepares the rebooking. AI reads the traffic reports, code checks the legal driving breaks. Built in one day at the Accel AI Innovate Hackathon Berlin ([live app](https://pixel-perfect-recreation-8263.lovable.app))
 - **[Calisthenics AI Coach](https://github.com/larissangongomilly/calisthenics-ai-coach):** live form feedback through the phone camera ([demo](https://calisthenics-ai-coach.pages.dev/?demo))
 - **Portfolio website** (in progress)
 - **Practice exam generator** (planned)
