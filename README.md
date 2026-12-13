@@ -1,20 +1,17 @@
-# Hi, I'm Larissa
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Radar scan of my interests: AI and agents, business and tech, cybersecurity, SAP, calisthenics, building products. Larissa Ngongo Milly, business informatics student at TU Berlin, 5th semester. I connect business, tech and AI, and I'm heading into cybersecurity. Core skills: Claude API, Java, SQL, React, Python. Languages: German, English (C1), French (B2), Spanish (basics)." />
+</p>
 
-I study **business informatics at TU Berlin**, right where business and technology meet. I like turning ideas into things people can actually use, and I learn best by building them.
+<p align="center">
+  <a href="https://calisthenics-ai-coach.pages.dev/?demo"><img src="assets/card-calisthenics.svg" width="49%" alt="Calisthenics AI Coach: live form feedback through the phone camera. Click to run the demo." /></a>
+  <a href="https://gleaming-crumble-91af6e.netlify.app"><img src="assets/card-parkscout.svg" width="49%" alt="ParkScout: how hard is it to park on a Berlin street. Click to run the app." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/larissangongomilly/OnSlot"><img src="assets/card-onslot.svg" width="49%" alt="OnSlot: AI control center for logistics, built in a team at the Accel AI Hackathon. Click to view the code." /></a>
+  <img src="assets/card-next.svg" width="49%" alt="Currently learning: cybersecurity and SAP." />
+</p>
 
-## What drives me
-- **AI and agents:** how AI can solve real problems for real people, not just look impressive
-- **SAP and business software:** the systems that keep companies running
-- **IT security:** defending systems and learning how attacks work
-- **Building products:** from the first idea to something live, including hackathons
-
-## What I'm working on
-- **[Calisthenics AI Coach](https://github.com/larissangongomilly/calisthenics-ai-coach):** live form feedback through the phone camera ([demo](https://calisthenics-ai-coach.pages.dev/?demo))
-- **Portfolio website** (in progress)
-- **Practice exam generator** (planned)
-
-## Languages
-German (native) · English (C1) · French (B2)
-
-## Contact
-[LinkedIn](https://www.linkedin.com/in/larissa-ngongo-milly-69809b332)
+<p align="center">
+  <a href="https://www.linkedin.com/in/larissa-ngongo-milly-69809b332"><img src="https://img.shields.io/badge/LinkedIn-connect-0e9f76?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1f2328" alt="LinkedIn" /></a>
+  <a href="mailto:ngongo25larissa@gmail.com"><img src="https://img.shields.io/badge/Email-say_hi-c27c00?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1f2328" alt="Email" /></a>
+</p>
